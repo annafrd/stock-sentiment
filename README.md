@@ -1,1 +1,1 @@
-# Stock-Sentiment-at-Scale
+# Stock Sentiment
